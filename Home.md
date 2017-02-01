@@ -6,7 +6,7 @@
 <TITLE>Standard MIDI file format, updated</TITLE>
 </HEAD>
 <BODY BGCOLOR="#FFE4B5">
-<CENTER><H1>Standard MIDI-File Format Spec. 1.1, updated</H1></CENTER>
+<CENTER><H1>Standard MIDI-File Format</H1></CENTER>
 <B><A HREF="index.html">Back</A></B>
 <CENTER><H2>Abstract.</H2>
 A detailed Specification of the Standard MIDI file format
