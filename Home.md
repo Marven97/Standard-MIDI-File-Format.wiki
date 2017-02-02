@@ -1063,7 +1063,7 @@ separated into four tracks: one for tempo and time signature, and
 three for the notes. A resolution of 96 &quot;ticks&quot; per
 quarter note is used. A time signature of 4/4 and a tempo of 120,
 though implied, are explicitly stated.<BR>
-![](http://www.music.mcgill.ca/~ich/classes/mumt306/test.gif)
+![](http://www.music.mcgill.ca/~ich/classes/mumt306/test.gif)<BR>
 The contents of the MIDI stream represented by this example
 are broken down here:
 <TABLE BORDER=1>
