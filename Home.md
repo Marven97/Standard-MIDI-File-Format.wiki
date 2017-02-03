@@ -74,7 +74,7 @@ file. The data can be stored in a binary file, nibbilized,
 ASCII, or translated symbolically to a printable text file. This
 spec addresses what's in the 8-bit stream. It does not address
 how a MIDI File will be transmitted over MIDI.
-
+<P><A HREF="#CONTENTS">Back to contents</A></P>
 <H2><A NAME="BM1_">1 - Sequences, Tracks, Chunks: File Block Structure</A></H2>
 
 <P>In this document, bit 0 means the least significant bit of a
@@ -159,7 +159,7 @@ by one or more track chunks.
  MTrk &lt;length of track data&gt;<BR>
  &lt;track data&gt;<BR>
  . . .
-
+<P><A HREF="#CONTENTS">Back to contents</A></P>
 <H2><A NAME="BM2_">2 - Chunk Descriptions</A></H2>
 
 <H3><A NAME="BM2_1">2.1 - Header Chunks</A></H3>
@@ -398,7 +398,7 @@ what they know about. However, they must not add anything of
 their own to the end of the meta- event. Sysex events and meta
 events cancel any running status which was in effect. Running
 status does not apply to and may not be used for these messages.
-
+<P><A HREF="#CONTENTS">Back to contents</A></P>
 <H2><A NAME="BM3_">3 - Meta-Events</A></H2>
 
 <P>A few meta-events are defined herein. It is not required for
@@ -588,6 +588,7 @@ probably stick to the standard features when using this format.
 <P>
 <A HREF="#BMA2_">See Appendix 2 - Program Fragments and Example MIDI Files</A> for an
 example midi file.
+<P><A HREF="#CONTENTS">Back to contents</A></P>
 <HR>
 <CENTER><H2><A NAME="BMA1_">Appendix 1 - MIDI Messages</A></H2></CENTER>
 <P ALIGN=LEFT>
@@ -706,6 +707,7 @@ sparingly, preferably under manual control. In particular, it should not
 be sent on power-up.<BR>In a MIDI file this is used as an escape to introduce
 &lt;meta events&gt;.</TD></TR>
 </TABLE>
+<P><A HREF="#CONTENTS">Back to contents</A></P>
 <HR>
 <CENTER><H3><A NAME="BMA1_2">Appendix 1.2 - Table of MIDI Controller Messages (Data Bytes)</A></H3></CENTER>
 <P ALIGN=LEFT>
