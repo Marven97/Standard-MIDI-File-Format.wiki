@@ -7,7 +7,6 @@
 </HEAD>
 <BODY BGCOLOR="#FFE4B5">
 <CENTER><H1>Standard MIDI-File Format</H1></CENTER>
-<B><A HREF="index.html">Back</A></B>
 <CENTER><H2>Abstract.</H2>
 A detailed Specification of the Standard MIDI file format
 <H1>Table of Contents</H1>
@@ -41,7 +40,6 @@ A detailed Specification of the Standard MIDI file format
 </UL>
 <LI><A HREF="#BMA2_">Appendix 2</A> - Program Fragments and Example MIDI Files
 </UL>
-<H3><A HREF="../index.html" target="_top">Return to CSW2 Home Page</A></H3>
 <P>
 <H3>Acknowledgement:</H3>
 This document was originally distributed in text format by The International
