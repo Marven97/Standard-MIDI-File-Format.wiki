@@ -9,7 +9,7 @@
 <CENTER><H1>Standard MIDI-File Format</H1></CENTER>
 <CENTER><H2>Abstract.</H2>
 A detailed Specification of the Standard MIDI file format
-<H1>Table of Contents</H1>
+<H1><A NAME="CONTENTS">Table of Contents</A></H1>
 </CENTER>
 <P ALIGN=LEFT><UL>
 <LI><A HREF="#BM0_">0 - Introduction</A>
@@ -849,6 +849,7 @@ The following table lists the MIDI Controller messages in numerical (binary) ord
 * Equipment must respond in order to comply with General MIDI level 1.<BR>
 ** This equals the number of channels, or zero if the number of channels
 equals the number of voices in the receiver.
+<P><A HREF="#CONTENTS">Back to contents</A></P>
 <HR>
 <CENTER><H3><A NAME="BMA1_3">Appendix 1.3 - Table of MIDI Note Numbers</A></H3></CENTER>
 <P ALIGN=LEFT>
@@ -873,6 +874,7 @@ which is an arbitrary but widely used assignment.</I>
 <TR><TD>8</TD><TD>108</TD><TD>109</TD><TD>110</TD><TD>111</TD><TD>112</TD><TD>113</TD><TD>114</TD><TD>115</TD><TD>116</TD><TD>117</TD><TD>118</TD><TD>119</TD></TR>
 <TR><TD>9</TD><TD>120</TD><TD>121</TD><TD>122</TD><TD>123</TD><TD>124</TD><TD>125</TD><TD>126</TD><TD>127</TD><TD>&nbsp;</TD><TD>&nbsp;</TD><TD>&nbsp;</TD><TD>&nbsp;</TD></TR>
 </TABLE>
+<P><A HREF="#CONTENTS">Back to contents</A></P>
 <HR>
 <CENTER><H3><A NAME="BMA1_4">Appendix 1.4 - General MIDI Instrument Patch Map</A></H3></CENTER>
 <P ALIGN=LEFT><UL>
@@ -973,6 +975,7 @@ as guides.
 <TR><TD>63.</TD><TD>SynthBrass 1</TD><TD>127.</TD><TD>Applause</TD></TR>
 <TR><TD>64.</TD><TD>SynthBrass 2</TD><TD>128.</TD><TD>Gunshot</TD></TR>
 </TABLE>
+<P><A HREF="#CONTENTS">Back to contents</A></P>
 <HR>
 <CENTER><H3><A NAME="BMA1_5">Appendix 1.5 - General MIDI Percussion Key Map</A></H3></CENTER>
 <P ALIGN=LEFT>
@@ -1011,6 +1014,7 @@ sounds are supported by General MIDI.
 <TR><TD>57</TD><TD>A3</TD><TD>Crash Cymbal 2</TD><TD>81</TD><TD>A5</TD><TD>Open Triangle</TD></TR>
 <TR><TD>58</TD><TD>A#3</TD><TD>Vibraslap</TD><TD>&nbsp;</TD><TD>&nbsp;</TD><TD>&nbsp;</TD></TR>
 </TABLE>
+<P><A HREF="#CONTENTS">Back to contents</A></P>
 <HR>
 <CENTER><H2><A NAME="BMA2_">Appendix 2 - Program Fragments and Example MIDI Files</A></H2></CENTER>
 <P ALIGN=LEFT>
@@ -1174,6 +1178,7 @@ Then, the track chunk for the third music track:
 <TR><TD>00 </TD><TD>3C 00 </TD><TD>running status</TD></TR>
 <TR><TD> 00 </TD><TD>FF 2F 00 </TD><TD>end of track</TD></TR>
 </TABLE>
+<P><A HREF="#CONTENTS">Back to contents</A></P>
 END.
 </body>
 </html>
