@@ -1174,7 +1174,6 @@ Then, the track chunk for the third music track:
 <TR><TD>00 </TD><TD>3C 00 </TD><TD>running status</TD></TR>
 <TR><TD> 00 </TD><TD>FF 2F 00 </TD><TD>end of track</TD></TR>
 </TABLE>
-<H3><A HREF="../index.html" target="_top">Return to CSW2 Home Page</A></H3>
 END.
 </body>
 </html>
